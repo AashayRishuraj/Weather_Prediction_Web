@@ -1,17 +1,13 @@
 # Weather Prediction Using AI & Machine Learning
 
+![Weather Prediction Banner](assets/weather-prediction-readme-banner.png)
 
+**A Django-based weather application integrating real-time weather data with Machine Learning to estimate rainfall classification and short-term temperature and humidity trends.**
 
-\<p align="center">
-&#x20; A Django-based weather application integrating real-time weather data with Machine Learning to estimate rainfall classification and short-term temperature and humidity trends.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python](https://img.shields.io/badge/Python-3.12-blue?logo=python)" alt="Python 3.12"/>
-&#x20; \<img src="[https://img.shields.io/badge/Django-5.1-green?logo=django](https://img.shields.io/badge/Django-5.1-green?logo=django)" alt="Django 5.1"/>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange)" alt="Random Forest"/>
-&#x20; \<img src="[https://img.shields.io/badge/API-OpenWeatherMap-orange](https://img.shields.io/badge/API-OpenWeatherMap-orange)" alt="OpenWeatherMap"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+![Django](https://img.shields.io/badge/Django-5.1-green?logo=django)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange)
+![OpenWeatherMap](https://img.shields.io/badge/API-OpenWeatherMap-orange)
 
 ---
 
@@ -35,21 +31,21 @@ The application demonstrates the integration of web development, API consumption
 
 ## Application Preview
 
-\<!-- Add your own dashboard screenshots here after uploading them to the repository. -->
+<!-- Add actual application screenshots here. -->
 
 ## Technology Stack
 
-| Category             | Technologies                                      |
-| -------------------- | ------------------------------------------------- |
-| Programming Language | Python                                            |
-| Backend Framework    | Django                                            |
-| Data Processing      | pandas, NumPy                                     |
-| Machine Learning     | scikit-learn                                      |
-| ML Algorithms        | Random Forest Classifier, Random Forest Regressor |
-| API Integration      | OpenWeatherMap API, requests                      |
-| Frontend             | HTML, CSS, JavaScript                             |
-| Deployment           | Render, Gunicorn, WhiteNoise                      |
-| Dataset              | Historical weather CSV                            |
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Backend Framework | Django |
+| Data Processing | pandas, NumPy |
+| Machine Learning | scikit-learn |
+| ML Algorithms | Random Forest Classifier, Random Forest Regressor |
+| API Integration | OpenWeatherMap API, requests |
+| Frontend | HTML, CSS, JavaScript |
+| Deployment | Render, Gunicorn, WhiteNoise |
+| Dataset | Historical weather CSV |
 
 ## Machine Learning Approach
 
@@ -67,9 +63,9 @@ A separate Random Forest Regression approach estimates sequential humidity value
 
 ### Dataset
 
-- File: `weather_data.csv`
-- Records: 366 rows
-- Format: CSV
+- **File:** `weather_data.csv`
+- **Records:** 366 rows
+- **Format:** CSV
 
 The dataset is loaded through a project-relative path rather than a machine-specific Windows directory.
 
@@ -77,6 +73,9 @@ The dataset is loaded through a project-relative path rather than a machine-spec
 
 ```text
 Weather_Prediction_Web/
+│
+├── assets/
+│   └── weather-prediction-readme-banner.png
 │
 ├── Weather_Project/
 │   ├── Weather_Project/
@@ -98,9 +97,6 @@ Weather_Prediction_Web/
 │   │   └── tests.py
 │   │
 │   └── manage.py
-│
-├── assets/
-│   └── weather-prediction-readme-banner.png
 │
 ├── weather_data.csv
 ├── requirements.txt
@@ -188,13 +184,13 @@ This repository includes a `render.yaml` Blueprint and `build.sh` deployment scr
 
 ### Environment Variables
 
-| Variable               | Configuration                              |
-| ---------------------- | ------------------------------------------ |
-| `OPENWEATHER_API_KEY`  | Your OpenWeatherMap API key                |
-| `SECRET_KEY`           | A secure, randomly generated Django secret |
-| `DEBUG`                | `False`                                    |
-| `ALLOWED_HOSTS`        | Your Render hostname                       |
-| `CSRF_TRUSTED_ORIGINS` | Your full HTTPS Render URL                 |
+| Variable | Configuration |
+|---|---|
+| `OPENWEATHER_API_KEY` | Your OpenWeatherMap API key |
+| `SECRET_KEY` | A secure, randomly generated Django secret |
+| `DEBUG` | `False` |
+| `ALLOWED_HOSTS` | Your Render hostname |
+| `CSRF_TRUSTED_ORIGINS` | Your full HTTPS Render URL |
 
 Refer to `render.yaml` for the deployment configuration.
 
@@ -235,4 +231,6 @@ This project is an educational demonstration of Machine Learning integration wit
 
 ---
 
-\<p align="center">   If you find this project interesting, consider giving the repository a ⭐. \</p>
+<p align="center">
+  If you find this project interesting, consider giving the repository a ⭐.
+</p>
